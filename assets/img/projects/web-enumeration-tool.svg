@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Web enumeration tool: browser window with reconnaissance output">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c141a"/><stop offset="1" stop-color="#0e241d"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#3ddc97" stop-opacity=".2"/><stop offset="1" stop-color="#3ddc97" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <circle cx="410" cy="235" r="235" fill="url(#glow)"/>
+
+  <!-- Browser window -->
+  <rect x="205" y="78" width="390" height="300" rx="16" fill="#0b1319" stroke="#243540" stroke-width="2"/>
+  <path d="M205 122h390" stroke="#243540" stroke-width="2"/>
+  <circle cx="232" cy="100" r="5" fill="#ff5f57"/><circle cx="250" cy="100" r="5" fill="#febc2e"/><circle cx="268" cy="100" r="5" fill="#28c840"/>
+  <rect x="292" y="90" width="220" height="20" rx="10" fill="#121e26"/>
+  <text x="384" y="104" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#79c0ff">https://target.example</text>
+
+  <!-- Output lines -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="14">
+    <text x="232" y="158" fill="#7f929f">$ python web_enum.py --url target</text>
+    <text x="232" y="186" fill="#3ddc97">[+] server      nginx/1.24</text>
+    <text x="232" y="212" fill="#3ddc97">[+] powered-by  PHP/8.2</text>
+    <text x="232" y="238" fill="#79c0ff">[+] /admin      301 → /login</text>
+    <text x="232" y="264" fill="#79c0ff">[+] /api/v1     200 OK (JSON)</text>
+    <text x="232" y="290" fill="#f5c56b">[!] /backup.zip 200 OK  ← exposed</text>
+    <text x="232" y="316" fill="#3ddc97">[+] robots.txt  disallow: /internal</text>
+    <text x="232" y="348" fill="#7f929f">[*] scanning complete — 47 endpoints</text>
+  </g>
+
+  <!-- Magnifier -->
+  <g fill="none" stroke="#3ddc97" stroke-width="4" stroke-linecap="round">
+    <circle cx="596" cy="330" r="34" fill="#0c1a18" stroke-opacity=".95"/>
+    <path d="M621 355l30 30"/>
+    <path d="M580 330h32M596 314v32" stroke-width="3" stroke-opacity=".8"/>
+  </g>
+
+  <!-- Floating tag -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.6">
+    <rect x="70" y="140" width="104" height="28" rx="14" fill="#101c22" stroke="#243540"/>
+    <text x="122" y="158" text-anchor="middle" fill="#79c0ff">RECON</text>
+    <rect x="632" y="196" width="104" height="28" rx="14" fill="#101c22" stroke="#243540"/>
+    <text x="684" y="214" text-anchor="middle" fill="#3ddc97">PYTHON</text>
+  </g>
+
+  <text x="400" y="462" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12.5" letter-spacing="2.6" fill="#3ddc97">PYTHON · BURPSUITE · RECON</text>
+</svg>

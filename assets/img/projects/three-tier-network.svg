@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Three-tier network architecture: core, distribution and access layers">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c141a"/><stop offset="1" stop-color="#0e241d"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#3ddc97" stop-opacity=".22"/><stop offset="1" stop-color="#3ddc97" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <circle cx="400" cy="225" r="240" fill="url(#glow)"/>
+
+  <!-- Links: core -> distribution -->
+  <g stroke="#3ddc97" stroke-opacity=".55" stroke-width="2" fill="none">
+    <path d="M250 112 L218 225 M250 112 L400 225 M400 112 L218 225 M400 112 L400 225 M400 112 L582 225 M550 112 L400 225 M550 112 L582 225"/>
+    <!-- distribution -> access -->
+    <path d="M218 225 L165 345 M218 225 L320 345 M400 225 L320 345 M400 225 L480 345 M582 225 L480 345 M582 225 L635 345"/>
+  </g>
+
+  <!-- Tier labels -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2.4" fill="#7f929f">
+    <text x="60" y="116">CORE</text>
+    <text x="60" y="229">DISTRIBUTION</text>
+    <text x="60" y="349">ACCESS</text>
+  </g>
+  <g stroke="#2a3d49" stroke-width="1">
+    <path d="M60 128 H140 M60 241 H180 M60 361 H126"/>
+  </g>
+
+  <!-- Core nodes -->
+  <g fill="#0f1c22" stroke="#3ddc97" stroke-width="2.5">
+    <circle cx="250" cy="112" r="25"/><circle cx="400" cy="112" r="25"/><circle cx="550" cy="112" r="25"/>
+  </g>
+  <g fill="#3ddc97">
+    <path d="M240 106h20M240 118h20M246 102l-6 4 6 4M254 114l6 4-6 4" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)"/>
+    <circle cx="393" cy="112" r="3"/><circle cx="407" cy="112" r="3"/><circle cx="400" cy="105" r="3"/>
+    <path d="M540 106h20M540 118h20M546 102l-6 4 6 4M554 114l6 4-6 4" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Distribution nodes -->
+  <g fill="#101f24" stroke="#3ddc97" stroke-opacity=".8" stroke-width="2.2">
+    <circle cx="218" cy="225" r="19"/><circle cx="400" cy="225" r="19"/><circle cx="582" cy="225" r="19"/>
+  </g>
+  <g fill="none" stroke="#3ddc97" stroke-opacity=".8" stroke-width="2" stroke-linecap="round">
+    <path d="M208 225h20M212 219l-5 6 5 6M228 219l5 6-5 6"/>
+    <path d="M390 225h20M394 219l-5 6 5 6M410 219l5 6-5 6"/>
+    <path d="M572 225h20M576 219l-5 6 5 6M592 219l5 6-5 6"/>
+  </g>
+
+  <!-- Access nodes -->
+  <g fill="#0e1a20" stroke="#79c0ff" stroke-opacity=".85" stroke-width="2">
+    <circle cx="165" cy="345" r="15"/><circle cx="320" cy="345" r="15"/><circle cx="480" cy="345" r="15"/><circle cx="635" cy="345" r="15"/>
+  </g>
+  <g fill="none" stroke="#79c0ff" stroke-opacity=".85" stroke-width="1.8" stroke-linecap="round">
+    <rect x="158" y="341" width="14" height="8" rx="1.5"/><rect x="313" y="341" width="14" height="8" rx="1.5"/><rect x="473" y="341" width="14" height="8" rx="1.5"/><rect x="628" y="341" width="14" height="8" rx="1.5"/>
+  </g>
+
+  <!-- End devices -->
+  <g stroke="#31424d" stroke-width="1.6" fill="#0c151a">
+    <path d="M140 345v34M190 345v34M295 345v34M345 345v42M455 345v42M505 345v34M610 345v34M660 345v34"/>
+    <rect x="126" y="379" width="28" height="18" rx="3"/><rect x="176" y="379" width="28" height="18" rx="3"/>
+    <rect x="281" y="379" width="28" height="18" rx="3"/><rect x="331" y="387" width="28" height="18" rx="3"/>
+    <rect x="441" y="387" width="28" height="18" rx="3"/><rect x="491" y="379" width="28" height="18" rx="3"/>
+    <rect x="596" y="379" width="28" height="18" rx="3"/><rect x="646" y="379" width="28" height="18" rx="3"/>
+  </g>
+
+  <!-- Travelling packets -->
+  <g fill="#3ddc97">
+    <circle cx="311" cy="166" r="3.5"/><circle cx="452" cy="170" r="3"/><circle cx="500" cy="282" r="3.5"/><circle cx="268" cy="292" r="3"/>
+  </g>
+
+  <text x="400" y="462" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12.5" letter-spacing="2.6" fill="#3ddc97">PACKET TRACER · VLANS · ROUTING</text>
+</svg>

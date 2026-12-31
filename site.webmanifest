@@ -1,0 +1,13 @@
+{
+  "name": "Pranjal Panta — Portfolio",
+  "short_name": "Pranjal Panta",
+  "description": "Network Engineer & Cybersecurity Enthusiast — projects, certifications, articles and an interactive terminal.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d7a52",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
